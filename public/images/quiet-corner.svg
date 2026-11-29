@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 440" role="img" aria-labelledby="title desc">
+  <title id="title">Sudut ruang tunggu yang nyaman</title>
+  <desc id="desc">Ilustrasi pasien dan petugas menyambut keluarga di ruang tunggu dengan tanaman hijau.</desc>
+  <rect width="620" height="440" rx="34" fill="#e2efe2"/>
+  <circle cx="497" cy="88" r="41" fill="#f6cd78"/>
+  <path d="M55 346h510" stroke="#b9d1c0" stroke-linecap="round" stroke-width="4"/>
+  <rect x="84" y="99" width="452" height="247" rx="24" fill="#f8f7ed"/>
+  <path d="M84 282h452v40c0 13-11 24-24 24H108c-13 0-24-11-24-24z" fill="#bedbc8"/>
+  <rect x="112" y="126" width="127" height="89" rx="14" fill="#cce4d0"/>
+  <path d="M124 199c28-37 52-41 91-5" fill="none" stroke="#75aa7c" stroke-width="8"/>
+  <circle cx="190" cy="153" r="13" fill="#f4c86e"/>
+  <rect x="285" y="179" width="175" height="80" rx="24" fill="#e78b72"/>
+  <rect x="299" y="191" width="148" height="34" rx="15" fill="#f7b39e"/>
+  <path d="M308 251v35M436 251v35" stroke="#82584a" stroke-linecap="round" stroke-width="9"/>
+  <circle cx="289" cy="162" r="24" fill="#d69670"/>
+  <path d="M264 162c1-28 46-32 51 3-13-14-34-13-51-3" fill="#69483a"/>
+  <path d="M263 196c11-22 44-22 55 0l11 39h-77z" fill="#4a8f76"/>
+  <circle cx="385" cy="154" r="23" fill="#a66c55"/>
+  <path d="M363 152c0-26 42-30 47-1-10-10-31-12-47 1" fill="#273f38"/>
+  <path d="M357 189c11-20 46-20 57 1l10 34h-78z" fill="#f3c96e"/>
+  <rect x="487" y="250" width="26" height="75" rx="8" fill="#8bb995"/>
+  <path d="M500 250c-26-20-24-48-6-64 20 18 23 43 6 64M500 270c28-14 34-36 24-54-21 11-32 31-24 54" fill="#5f9e70"/>
+  <rect x="479" y="319" width="43" height="20" rx="5" fill="#b77d56"/>
+  <path d="M135 373c22-20 44-19 67 0M449 373c22-20 44-19 67 0" fill="none" stroke="#fffefa" stroke-linecap="round" stroke-width="7"/>
+  <circle cx="95" cy="67" r="8" fill="#e78b72"/>
+  <circle cx="543" cy="203" r="8" fill="#70a97f"/>
+</svg>

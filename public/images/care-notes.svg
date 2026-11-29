@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 390" role="img" aria-labelledby="title desc">
+  <title id="title">Catatan kecil yang membuat perjalanan lebih jelas</title>
+  <desc id="desc">Ilustrasi tiket digital, jam, dan hati di atas latar hijau lembut.</desc>
+  <rect width="560" height="390" rx="30" fill="#e8f0df"/>
+  <circle cx="430" cy="86" r="45" fill="#f3ca70"/>
+  <circle cx="116" cy="292" r="38" fill="#e98d74"/>
+  <rect x="135" y="70" width="270" height="244" rx="30" fill="#fffefa"/>
+  <rect x="160" y="98" width="118" height="14" rx="7" fill="#9ab4a1"/>
+  <rect x="160" y="131" width="215" height="79" rx="19" fill="#1e5c4d"/>
+  <text x="181" y="164" fill="#c4e3d0" font-family="Arial,sans-serif" font-size="13">NOMOR ANTRIAN</text>
+  <text x="181" y="194" fill="#fff2ce" font-family="Arial,sans-serif" font-size="27" font-weight="700">GIG-261113-018</text>
+  <rect x="160" y="232" width="88" height="36" rx="12" fill="#e4f2e8"/>
+  <text x="176" y="255" fill="#28735e" font-family="Arial,sans-serif" font-size="12" font-weight="700">MENUNGGU</text>
+  <path d="M306 252h67" stroke="#e78b72" stroke-linecap="round" stroke-width="8"/>
+  <path d="M339 237v29" stroke="#e78b72" stroke-linecap="round" stroke-width="8"/>
+  <path d="M449 202c-22-20-49-2-42 20 4 14 27 27 42 39 15-12 38-25 42-39 7-22-20-40-42-20z" fill="#e78b72"/>
+  <path d="M70 121h44M92 99v44" stroke="#fffefa" stroke-linecap="round" stroke-width="7"/>
+  <circle cx="470" cy="299" r="8" fill="#81b08a"/>
+  <circle cx="489" cy="315" r="5" fill="#81b08a"/>
+</svg>
